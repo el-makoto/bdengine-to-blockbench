@@ -1,0 +1,1 @@
+To use it, you must place all the .bdengine files you want to convert into a single folder. Put the script in that same folder, then double-click it or run in the command prompt: python bdengine2json.py. Once converted, you will be able to use the .json files in Blockbench.
